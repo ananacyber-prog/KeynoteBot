@@ -1,0 +1,11 @@
+{
+  "name": "Keynote Bot",
+  "description": "AI-powered web application to record Zoom, YouTube, or live speech and instantly transcribe it to text.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "audio_recording",
+    "ai_transcription"
+  ]
+}
